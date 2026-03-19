@@ -1,5 +1,6 @@
 -- 1. สร้างตาราง students พร้อมเพิ่มฟิลด์โครงงานให้แตกต่าง [2]
 CREATE TABLE IF NOT EXISTS students (
+    use mydb;
     id INT AUTO_INCREMENT PRIMARY KEY,
     student_id VARCHAR(15) NOT NULL,
     full_name VARCHAR(255) NOT NULL,
